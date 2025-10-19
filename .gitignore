@@ -16,6 +16,9 @@
 # next.js
 /.next/
 /out/
+/build
+/.turbo/
+/.cache/
 
 # production
 /build
@@ -23,6 +26,18 @@
 # misc
 .DS_Store
 *.pem
+Thumbs.db
+*.log
+temp/
+tmp/
+
+# Editor & IDE Files
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
 
 # debug
 npm-debug.log*
